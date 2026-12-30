@@ -4,7 +4,7 @@
 
 A group chat for your Claude Code sessions. Every session reports back to one place, so you always know which task is done, which is still working, and which is waiting for you.
 
-Part of [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system), together with [AI Workbench](https://github.com/ShiyuFan0820/ai-workbench).
+It is part of [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system), together with [AI Workbench](https://github.com/ShiyuFan0820/ai-workbench).
 
 > **Status:** the app code is being prepared for release. This repo has the full documentation and screenshots now; the code will be added here.
 
@@ -29,7 +29,7 @@ Annotated tour: ![Main window, annotated](docs/img/01-overview.png)
 
 - **You need a Claude subscription with Claude Code** (Pro or Max) and the Claude desktop app on macOS. SessionHub does not include any AI model of its own.
 - **Your Mac has to stay on**, with the SessionHub app and the Claude desktop app open. Sessions run on your Mac; if it sleeps, nothing moves. To check in from your phone, see [Use it on your phone](#use-it-on-your-phone).
-- **Ready to use out of the box.** It comes with two members: the **Coordinator**, who routes your messages, and **G**, a general session agent for anything that does not need a specialist. You do not have to create any session agent yourself to start.
+- **Two members to start with:** the **Coordinator**, who routes your messages, and **G**, a general session agent for anything that does not need a specialist. You do not have to create any session agent yourself to start.
 - **Extra usage:** the Coordinator is itself a small Claude session (runs on Sonnet). In my own use over one week it accounted for about **13% of total Claude Code usage**; the task sessions cost the same as using Claude Code directly.
 
 ## The problem
@@ -66,7 +66,7 @@ Each feature has an annotated screenshot.
 
    ![Feature 5](docs/img/06-agent.png)
 
-6. **Task chat.** Open one task to talk to that session only, apart from the group.
+6. **Task chat.** Open one task to talk to that session only, outside the group.
 
    ![Feature 6](docs/img/07-task-chat.png)
 
@@ -78,7 +78,7 @@ Each feature has an annotated screenshot.
 
    ![Feature 8](docs/img/09-files.png)
 
-9. **Approval bar.** Permission requests from all sessions appear in a bar at the bottom of the window, to allow or deny there.
+9. **Approval bar.** Permission requests from all sessions appear in one bar at the bottom of the window, where you allow or deny them.
 
    ![Feature 9](docs/img/10-approve.png)
 
@@ -95,7 +95,7 @@ Each feature has an annotated screenshot.
 ![How it works](docs/img/architecture.png)
 
 1. You send a message in the group.
-2. The coordinator (a Claude session) reads it and either opens a new numbered task session for the session agent you named, or forwards your reply to an existing one.
+2. The Coordinator (a Claude session) reads it and either opens a new numbered task session for the session agent you named, or forwards your reply to an existing one.
 3. Each task session works on its own and posts a short report to the group at the end of every round, with a status: working, done, waiting for you, or error.
 4. The desktop app shows the reports, updates the ticks and the "waiting for you" count, and notifies you.
 
@@ -104,7 +104,7 @@ Each feature has an annotated screenshot.
 1. Install SessionHub and open it. The group already has the Coordinator and G. ![Step 1](docs/img/how-1.png)
 2. Give your first task: type `@G summarise this PDF` and attach the file. ![Step 2](docs/img/how-2.png)
 3. Wait for the report. When a task needs you, it turns red; reply with `#number your reply`, or click the task to chat with it directly. ![Step 3](docs/img/how-3.png)
-4. When you notice you keep asking for the same kind of work, ask the Coordinator to create a session agent for it (feature 11). From then on, `@NewAgent` takes those tasks.
+4. When you notice you keep asking for the same kind of work, ask the Coordinator to create a session agent for it (feature 11). From then on, `@` it for that kind of task.
 
 ## Use it on your phone
 
@@ -152,7 +152,7 @@ Everything runs on your own Mac.
 
 给 Claude Code 会话用的群聊。所有会话都回到同一个地方汇报：哪个任务做完了、哪个还在做、哪个在等你，一眼就知道。
 
-它是 [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system#zh) 的一部分，另一部分是 [AI 工作台](https://github.com/ShiyuFan0820/ai-workbench#zh)。
+它是 [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system#zh) 的一部分，和 [AI 工作台](https://github.com/ShiyuFan0820/ai-workbench#zh) 配合使用。
 
 > <strong>状态：</strong> 程序代码正在整理，准备开源。这个仓库现在有完整的说明和截图，代码之后放进来。
 
@@ -177,7 +177,7 @@ Everything runs on your own Mac.
 
 - <strong>需要 Claude 订阅（Pro 或 Max，带 Claude Code）</strong>，以及 macOS 上的 Claude 桌面程序。SessionHub 本身不带任何 AI 模型。
 - <strong>电脑要一直开着</strong>，SessionHub 和 Claude 桌面程序都要开着。会话在你的 Mac 上跑，电脑睡着了就不会动。想在手机上看，见「在手机上用」一节。
-- <strong>装好就能用。</strong> 自带两个成员：负责转话的<strong>群管家</strong>，和通用的 session agent <strong>G</strong>（不需要专人的事都可以交给它）。一开始不用自己建任何 session agent。
+- <strong>自带两个成员：</strong>负责转话的<strong>群管家</strong>，和通用的 session agent <strong>G</strong>（不需要专人的事都可以交给它）。一开始不用自己建任何 session agent。
 - <strong>额外用量：</strong> 群管家本身也是一个 Claude 会话（用 Sonnet）。我自己用了一周，它约占 Claude Code 总用量的 <strong>13%</strong>；干活的任务会话和直接用 Claude Code 一样，不额外多花。
 
 ## 要解决的问题
@@ -202,7 +202,7 @@ Everything runs on your own Mac.
 
    ![功能 2](docs/img/zh/03-ticks.png)
 
-3. <strong>「等你回复」突出显示。</strong>等你的任务标红，顶部显示计数，点计数跳过去。
+3. <strong>「等你回复」突出显示。</strong>等你的任务标红，顶部显示数量，点一下跳过去。
 
    ![功能 3](docs/img/zh/04-waiting.png)
 
@@ -214,7 +214,7 @@ Everything runs on your own Mac.
 
    ![功能 5](docs/img/zh/06-agent.png)
 
-6. <strong>任务聊天框。</strong>点进一个任务，只和这个会话聊，和群分开。
+6. <strong>任务聊天框。</strong>点进一个任务，单独和这个会话聊，不在群里刷屏。
 
    ![功能 6](docs/img/zh/07-task-chat.png)
 
@@ -222,7 +222,7 @@ Everything runs on your own Mac.
 
    ![功能 7](docs/img/zh/08-forward.png)
 
-8. <strong>图片和文件。</strong>在群里或任务聊天框里粘贴截图、加文件，发到对应任务的会话。
+8. <strong>图片和文件。</strong>在群里或任务聊天框里粘贴截图、加文件，会发到对应任务的会话。
 
    ![功能 8](docs/img/zh/09-files.png)
 
@@ -234,7 +234,7 @@ Everything runs on your own Mac.
 
    ![功能 10](docs/img/zh/10b-scheduled.png)
 
-11. <strong>聊天新建 session agent。</strong>对群管家或 G 说要什么样的成员，它一次问一个问题（名字、做什么、交付什么），写好角色说明，把新成员加进群。
+11. <strong>聊天新建 session agent。</strong>对群管家或 G 说你要什么样的成员，它一次问一个问题（名字、做什么、交付什么），写好角色说明，把新成员加进群。
 
    ![功能 11](docs/img/zh/11-new-agent.png)
 
@@ -252,7 +252,7 @@ Everything runs on your own Mac.
 1. 安装并打开 SessionHub，群里已经有群管家和 G。 ![第 1 步](docs/img/zh/how-1.png)
 2. 派第一个任务：输入 `@G 帮我总结这个 PDF`，附上文件。 ![第 2 步](docs/img/zh/how-2.png)
 3. 等汇报。要你处理的任务会变红；用 `#编号 你的话` 回复，或者点进这个任务直接和它聊。 ![第 3 步](docs/img/zh/how-3.png)
-4. 发现同一类活总在派时，让群管家给它建一个 session agent（功能 11）。之后这类活直接 `@新的 session agent`。
+4. 发现同一类活总在派时，让群管家给它建一个 session agent（功能 11）。之后这类活直接 @ 它。
 
 ## 在手机上用
 
@@ -266,6 +266,15 @@ Everything runs on your own Mac.
 ![手机](docs/img/zh/phone-3.png)
 
 手机上能看群、派活、回复、发图片和文件、搜索；打开某个任务的 Claude 会话还是要在 Mac 上。Mac 必须开着并联网。
+
+## 自定义
+
+- session agent：聊天就能建（功能 11），生成的角色说明之后也可以自己改。
+- 群规：一个文件，规定汇报的格式和什么时候提醒。
+
+## 问题记录
+
+我遇到过的问题和解决办法，比如：从侧边栏或手机开的会话不能再开新会话，所以程序会一直备着两个待命会话。
 
 ## 整体体系的一部分
 
