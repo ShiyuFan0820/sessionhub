@@ -58,7 +58,7 @@ Each feature has an annotated screenshot.
 
    ![Feature 3](docs/img/04-waiting.png)
 
-4. **Notifications.** A Mac banner, and an optional phone push, when a task finishes or needs you.
+4. **Notifications.** A Mac banner when a task finishes or needs you; click it to open that task. Phone notifications are not supported yet.
 
    ![Feature 4](docs/img/05-notify.png)
 
@@ -206,7 +206,7 @@ Everything runs on your own Mac.
 
    ![功能 3](docs/img/zh/04-waiting.png)
 
-4. <strong>提醒。</strong>任务做完或要你处理时，Mac 横幅提醒，可选手机推送。
+4. <strong>提醒。</strong>任务做完或要你处理时，Mac 弹出横幅，点一下打开那个任务。手机推送暂时还没有。
 
    ![功能 4](docs/img/zh/05-notify.png)
 
