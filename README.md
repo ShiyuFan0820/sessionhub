@@ -183,9 +183,9 @@ Everything runs on your own Mac.
 
 下文统一叫 session agent，避免和平常说的「智能体」混淆。
 
-![主界面](docs/img/00-hero.png)
+![主界面](docs/img/zh/00-hero.png)
 
-带标注的导览：![主界面（带标注）](docs/img/01-overview.png)
+带标注的导览：![主界面（带标注）](docs/img/zh/01-overview.png)
 
 ## 开始之前
 
@@ -215,64 +215,64 @@ Everything runs on your own Mac.
 
 每条功能都配了带标注的截图。
 
-1. **像给同事发消息一样派活。**输入 `@Builder 做一个发票解析脚本`，就这样：一个带编号的会话（`#22`）打开，Builder 的角色已经读好。  
-   **巧妙在：**编号。每个任务都有自己的编号，五个 Builder 任务同时跑，用 `#22 …` 回复也不会串。
+1. **像给同事发消息一样派活。**输入 `@小建 写一个发票解析脚本`，就这样：一个带编号的会话（`#22`）打开，小建的角色已经读好。  
+   **巧妙在：**编号。每个任务都有自己的编号，五个小建的任务同时跑，用 `#22 …` 回复也不会串。
 
-   ![功能 1](docs/img/02-assign.png)
+   ![功能 1](docs/img/zh/02-assign.png)
 
 2. **不用点进去，就知道每个任务到哪了。**你的消息下面的勾会变：已发出、已收到、在做（黄）、做完（绿）、等你（红）。  
    **巧妙在：**借用了大家在聊天软件里早就熟悉的已读勾，不用学。
 
-   ![功能 2](docs/img/03-ticks.png)
+   ![功能 2](docs/img/zh/03-ticks.png)
 
 3. **要你处理的，一眼就看到。**等你的任务标红，顶部计数，点一下跳过去。  
    **巧妙在：**「等你回复」和「已完成」分开计数，顶部那个数字就是你真正要做的事，不是一堆噪音。
 
-   ![功能 3](docs/img/04-waiting.png)
+   ![功能 3](docs/img/zh/04-waiting.png)
 
 4. **人可以离开电脑。**任务做完或要你处理时，Mac 横幅提醒，可选手机推送。  
    **巧妙在：**只在最要紧的两个时刻提醒你，不是每条消息都响。
 
-   ![功能 4](docs/img/05-notify.png)
+   ![功能 4](docs/img/zh/05-notify.png)
 
 5. **每个 session agent 都有主页，像一个同事。**点头像看它的全部任务，按最近活跃排序，每个任务的最新成果直接能看。  
    **巧妙在：**它这周帮你做了什么，一眼看完，不用在群里往上翻。
 
-   ![功能 5](docs/img/06-agent.png)
+   ![功能 5](docs/img/zh/06-agent.png)
 
 6. **每个任务都有专属聊天框。**点进一个任务，只和这个会话继续聊。  
    **巧妙在：**群里保持清爽的总览，细节来回放在任务自己的聊天框里，就像私聊同事，而不是刷屏工作群。
 
-   ![功能 6](docs/img/07-task-chat.png)
+   ![功能 6](docs/img/zh/07-task-chat.png)
 
-7. **一键转交工作。**把结果转给另一个 session agent，比如把 Builder 写的脚本转给 Reviewer 检查。  
+7. **一键转交工作。**把结果转给另一个 session agent，比如把小建写的脚本转给小审检查。  
    **巧妙在：**转过去的消息自带上下文（哪个任务、什么结果），接手的会话一开始就知道情况，不用从零讲。
 
-   ![功能 7](docs/img/08-forward.png)
+   ![功能 7](docs/img/zh/08-forward.png)
 
 8. **图片和文件直接粘贴。**在群里或任务聊天框里粘贴截图、加文件。  
    **巧妙在：**自动送到对应任务的会话，不用先存进文件夹、再输路径。
 
-   ![功能 8](docs/img/09-files.png)
+   ![功能 8](docs/img/zh/09-files.png)
 
 9. **不用切窗口就能批准。**会话要权限时，窗口底部出现批准横条。  
    **巧妙在：**Claude Code 的权限请求本来藏在各个会话里；这里全部集中到一处，任务不会因为一个你没看到的「允许」干等几个小时。
 
-   ![功能 9](docs/img/10-approve.png)
+   ![功能 9](docs/img/zh/10-approve.png)
 
 10. **定时任务的结果主动来找你。**每天、每周、每月的定时任务，每跑一次结果就发到同一个群。  
    **巧妙在：**结果像同事发来的一条消息，而不是埋在运行记录里，要点进去再选哪一天。
 
-   ![功能 10](docs/img/10b-scheduled.png)
+   ![功能 10](docs/img/zh/10b-scheduled.png)
 
 11. **聊天就能招一个新的 session agent。**对群管家或 G 说「帮我建一个每周写销售报告的 session agent」。  
    **巧妙在：**你用大白话描述这份工作，它一次问一个问题（叫什么、做什么、交付什么），帮你写好角色说明，新的 session agent 自己进群。不用碰配置文件。
 
-   ![功能 11](docs/img/11-new-agent.png)
+   ![功能 11](docs/img/zh/11-new-agent.png)
 
 ## 工作流程
 
-![工作流程](docs/img/architecture.png)
+![工作流程](docs/img/zh/architecture.png)
 
 1. 你在群里发一句话。
 2. 群管家（一个 Claude 会话）读到后，给你点名的 session agent 开一个带编号的任务会话，或者把你的回复转给已有的会话。
@@ -281,9 +281,9 @@ Everything runs on your own Mac.
 
 ## 使用方法
 
-1. 安装并打开 SessionHub，群里已经有群管家和 G。 ![第 1 步](docs/img/how-1.png)
-2. 派第一个任务：输入 `@G 帮我总结这个 PDF`，附上文件。 ![第 2 步](docs/img/how-2.png)
-3. 等汇报。要你处理的任务会变红；用 `#编号 你的话` 回复，或者点进这个任务直接和它聊。 ![第 3 步](docs/img/how-3.png)
+1. 安装并打开 SessionHub，群里已经有群管家和 G。 ![第 1 步](docs/img/zh/how-1.png)
+2. 派第一个任务：输入 `@G 帮我总结这个 PDF`，附上文件。 ![第 2 步](docs/img/zh/how-2.png)
+3. 等汇报。要你处理的任务会变红；用 `#编号 你的话` 回复，或者点进这个任务直接和它聊。 ![第 3 步](docs/img/zh/how-3.png)
 4. 发现同一类活总在派时，让群管家给它建一个 session agent（功能 11）。之后这类活直接 `@新的 session agent`。
 
 ## 在手机上用
@@ -291,11 +291,11 @@ Everything runs on your own Mac.
 活还是在 Mac 上干，手机只是看群和发话的窗口。
 
 1. Mac 和手机都装 [Tailscale](https://tailscale.com)，登录同一个账号。
-2. 在 Mac 上的 SessionHub 里点 **菜单 > 用手机打开**，出现二维码。 ![二维码](docs/img/phone-1.png)
-3. 用手机扫码，把手机上显示的 6 位码输进 Mac，配对完成。 ![配对](docs/img/phone-2.png)
+2. 在 Mac 上的 SessionHub 里点 **菜单 > 用手机打开**，出现二维码。 ![二维码](docs/img/zh/phone-1.png)
+3. 用手机扫码，把手机上显示的 6 位码输进 Mac，配对完成。 ![配对](docs/img/zh/phone-2.png)
 4. 可选：把页面加到主屏幕，像 App 一样打开。
 
-![手机](docs/img/phone-3.png)
+![手机](docs/img/zh/phone-3.png)
 
 手机上能看群、派活、回复、发图片和文件、搜索；打开某个任务的 Claude 会话还是要在 Mac 上。Mac 必须开着并联网。
 
