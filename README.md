@@ -42,58 +42,51 @@ Annotated tour: ![Main window, annotated](docs/img/01-overview.png)
 
 A group chat is the simplest way to see a team at a glance: who is working, who is done, who is waiting for you. So I made every Claude Code session report to one group, and made the group the place where I give out work and reply.
 
-## Why you will like it
-
-- **You stop checking sessions; they come to you.** One window tells you what is done, what is still working and what is waiting for you.
-- **Nothing new to learn.** It looks and works like the group chats you already use: `@` someone to give work, reply to carry on.
-- **The same helper for the same kind of work.** Each session agent keeps its role across tasks, so similar work is done the same way every time. With the [knowledge base method](https://github.com/ShiyuFan0820/ai-work-system/blob/main/HANDOVER.md) it also remembers your corrections.
-- **No new AI bill.** It runs on the Claude subscription you already have; only the Coordinator adds a little usage.
-
-## Features
+## Main features
 
 Each feature has an annotated screenshot.
 
-1. **Give out work the way you message a colleague.** Type `@Builder build an invoice parser` and that is it: a numbered session (`#22`) opens with Builder's role already loaded. Every task gets its own number, so five Builder tasks can run at once and `#22 ...` always reaches the right one.
+1. **Give out tasks with @.** Type `@Builder build an invoice parser` in the group. A numbered task session (`#22`) opens with Builder's role loaded; reply with `#22 ...` to reach that task.
 
    ![Feature 1](docs/img/02-assign.png)
 
-2. **Know where every task is without opening it.** Ticks under your message move from sent, to received, to working (yellow), to done (green) or waiting for you (red). They work like the read receipts you know from chat apps, so there is nothing new to learn.
+2. **Progress ticks.** Ticks under your message show sent, received, working (yellow), done (green) and waiting for you (red).
 
    ![Feature 2](docs/img/03-ticks.png)
 
-3. **What needs you jumps out.** Tasks waiting for you are marked red and counted at the top; one click takes you there. "Waiting for you" is counted apart from "done", so the number at the top is your real to-do list.
+3. **"Waiting for you" highlighted.** Tasks waiting for you are marked red and counted at the top; click the count to jump to them.
 
    ![Feature 3](docs/img/04-waiting.png)
 
-4. **Walk away from your desk.** A Mac banner, and an optional phone push, when a task finishes or needs you. You are only told at the two moments that matter, not on every message.
+4. **Notifications.** A Mac banner, and an optional phone push, when a task finishes or needs you.
 
    ![Feature 4](docs/img/05-notify.png)
 
-5. **Every session agent has a profile, like a team member.** Click an avatar to see all its tasks, newest activity first, each with its latest result. You see what it has done for you this week without scrolling the group.
+5. **Session agent profiles.** Click an avatar to see all of that session agent's tasks, newest activity first, with the latest result of each.
 
    ![Feature 5](docs/img/06-agent.png)
 
-6. **A private chat for every task.** Open one task to keep talking to just that session. The group stays a clean overview; the detailed back-and-forth stays in the task's own chat, as you would message a colleague directly.
+6. **Task chat.** Open one task to talk to that session only, apart from the group.
 
    ![Feature 6](docs/img/07-task-chat.png)
 
-7. **Hand work over in one click.** Forward a result to another session agent, for example Builder's script to Reviewer. The forwarded message carries its context (which task, what result), so the next session starts informed instead of from zero.
+7. **Forward.** Forward a result to another session agent, for example Builder's script to Reviewer, with the task and result attached.
 
    ![Feature 7](docs/img/08-forward.png)
 
-8. **Paste images and files straight in.** Drop a screenshot or attach a file in the group or a task chat. It goes to the right task's session by itself: no saving to a folder and typing a path.
+8. **Images and files.** Paste a screenshot or attach a file in the group or a task chat; it is sent to that task's session.
 
    ![Feature 8](docs/img/09-files.png)
 
-9. **Approve without switching windows.** When a session asks for a permission, an approval bar appears at the bottom of the window. Permission prompts from every session come to one place, so a task never sits for hours waiting for a click you did not see.
+9. **Approval bar.** Permission requests from all sessions appear in a bar at the bottom of the window, to allow or deny there.
 
    ![Feature 9](docs/img/10-approve.png)
 
-10. **Scheduled task results come to you.** Every run of a daily, weekly or monthly scheduled task posts its result into the same group. Results arrive like a message from a team member, instead of being buried in a run history.
+10. **Scheduled task results in the group.** Each run of a daily, weekly or monthly scheduled task posts its result into the group.
 
    ![Feature 10](docs/img/10b-scheduled.png)
 
-11. **Add a new session agent just by chatting.** Tell the Coordinator or G "create a session agent that writes weekly sales reports". It asks you one question at a time (name, what it does, what it hands back), writes the role for you, and the new session agent joins the group by itself. No config files.
+11. **Create a session agent by chatting.** Tell the Coordinator or G what you need; it asks for the name, job and deliverable one question at a time, writes the role and adds the new session agent to the group.
 
    ![Feature 11](docs/img/11-new-agent.png)
 
@@ -197,58 +190,51 @@ Everything runs on your own Mac.
 
 群聊最直观：谁在干活、谁做完了、谁在等你，一眼就看到。所以我让每个 Claude Code 会话都到同一个群里汇报，派活、回复也都在群里。
 
-## 为什么好用
-
-- <strong>不用再一个个点会话，它们自己来找你。</strong> 一个窗口告诉你哪些做完了、哪些还在做、哪些在等你。
-- <strong>不用学。</strong> 长得和用起来都像你天天用的群聊：`@` 谁就是派活，回一句就是接着做。
-- <strong>同一类活交给同一个帮手。</strong> 每个 session agent 的角色跨任务保持不变，同类工作每次都按同样的方式做；配合知识库管理方法，它还会记住你的纠正。
-- <strong>不多花 AI 的钱。</strong> 用的就是你现有的 Claude 订阅，只有群管家多一点用量。
-
-## 功能
+## 主要功能
 
 每条功能都配了带标注的截图。
 
-1. <strong>像给同事发消息一样派活。</strong>输入 `@小建 写一个发票解析脚本`，就这样：一个带编号的会话（`#22`）打开，小建的角色已经读好。每个任务都有自己的编号，五个小建的任务同时跑，用 `#22 …` 回复也不会串。
+1. <strong>@ 派活。</strong>在群里输入 `@小建 写一个发票解析脚本`，会开一个带编号的任务会话（`#22`），读好小建的角色；用 `#22 …` 回复就发到这个任务。
 
    ![功能 1](docs/img/zh/02-assign.png)
 
-2. <strong>不用点进去，就知道每个任务到哪了。</strong>你的消息下面的勾会变：已发出、已收到、在做（黄）、做完（绿）、等你（红）。和聊天软件里的已读勾一样，不用学。
+2. <strong>进度勾。</strong>你的消息下面的勾显示：已发出、已收到、在做（黄）、做完（绿）、等你（红）。
 
    ![功能 2](docs/img/zh/03-ticks.png)
 
-3. <strong>要你处理的，一眼就看到。</strong>等你的任务标红，顶部计数，点一下跳过去。「等你回复」和「已完成」分开计数，顶部的数字就是你真正要做的事。
+3. <strong>「等你回复」突出显示。</strong>等你的任务标红，顶部显示计数，点计数跳过去。
 
    ![功能 3](docs/img/zh/04-waiting.png)
 
-4. <strong>人可以离开电脑。</strong>任务做完或要你处理时，Mac 横幅提醒，可选手机推送。只在最要紧的两个时刻提醒你，不是每条消息都响。
+4. <strong>提醒。</strong>任务做完或要你处理时，Mac 横幅提醒，可选手机推送。
 
    ![功能 4](docs/img/zh/05-notify.png)
 
-5. <strong>每个 session agent 都有主页，像一个同事。</strong>点头像看它的全部任务，按最近活跃排序，每个任务的最新成果直接能看。它这周帮你做了什么，一眼看完，不用在群里往上翻。
+5. <strong>session agent 主页。</strong>点头像看这个 session agent 的全部任务，按最近活跃排序，带每个任务的最新成果。
 
    ![功能 5](docs/img/zh/06-agent.png)
 
-6. <strong>每个任务都有专属聊天框。</strong>点进一个任务，只和这个会话继续聊。群里保持清爽的总览，细节来回放在任务自己的聊天框里，就像私聊同事，不刷屏工作群。
+6. <strong>任务聊天框。</strong>点进一个任务，只和这个会话聊，和群分开。
 
    ![功能 6](docs/img/zh/07-task-chat.png)
 
-7. <strong>一键转交工作。</strong>把结果转给另一个 session agent，比如把小建写的脚本转给小审检查。转过去的消息自带上下文（哪个任务、什么结果），接手的会话一开始就知道情况，不用从零讲。
+7. <strong>转交。</strong>把结果转给另一个 session agent，比如把小建的脚本转给小审，自动带上任务和结果。
 
    ![功能 7](docs/img/zh/08-forward.png)
 
-8. <strong>图片和文件直接粘贴。</strong>在群里或任务聊天框里粘贴截图、加文件。自动送到对应任务的会话，不用先存进文件夹再输路径。
+8. <strong>图片和文件。</strong>在群里或任务聊天框里粘贴截图、加文件，发到对应任务的会话。
 
    ![功能 8](docs/img/zh/09-files.png)
 
-9. <strong>不用切窗口就能批准。</strong>会话要权限时，窗口底部出现批准横条。各个会话的权限请求都集中到这里，任务不会因为一个没看到的「允许」干等几个小时。
+9. <strong>批准横条。</strong>各个会话的权限请求都显示在窗口底部的横条里，在这里允许或拒绝。
 
    ![功能 9](docs/img/zh/10-approve.png)
 
-10. <strong>定时任务的结果主动来找你。</strong>每天、每周、每月的定时任务，每跑一次结果就发到同一个群。结果像同事发来的一条消息，不用再点进运行记录去找。
+10. <strong>定时任务结果进群。</strong>每天、每周、每月的定时任务，每跑一次结果就发到群里。
 
    ![功能 10](docs/img/zh/10b-scheduled.png)
 
-11. <strong>聊天就能招一个新的 session agent。</strong>对群管家或 G 说「帮我建一个每周写销售报告的 session agent」。它一次问一个问题（叫什么、做什么、交付什么），帮你写好角色说明，新的 session agent 自己进群。不用碰配置文件。
+11. <strong>聊天新建 session agent。</strong>对群管家或 G 说要什么样的成员，它一次问一个问题（名字、做什么、交付什么），写好角色说明，把新成员加进群。
 
    ![功能 11](docs/img/zh/11-new-agent.png)
 
