@@ -4,6 +4,8 @@
 
 A group chat for your Claude Code sessions. Every session reports back to one place, so you always know which task is done, which is still working, and which is waiting for you.
 
+Part of [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system), together with [AI Workbench](https://github.com/ShiyuFan0820/ai-workbench).
+
 > **Status:** the app code is being prepared for release. This repo has the full documentation and screenshots now; the code will be added here.
 
 > **This is not an "agents talking to each other" framework.** Each member of the group is a session agent you direct. SessionHub only collects their reports into one chat and lets you reply, approve and hand work over from there.
@@ -135,7 +137,7 @@ Problems I ran into and how I solved them, for example: sessions started from th
 
 ## Part of a bigger system
 
-SessionHub is where work gets done. It works on its own, but it is one part of my [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system):
+SessionHub is where work gets done. It works on its own, but it is one part of [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system):
 - **[AI Workbench](https://github.com/ShiyuFan0820/ai-workbench)** keeps the records: results from session agents are saved there, and its scheduled reminders and reviews are posted into this group.
 - A **knowledge base method** ([`HANDOVER.md`](https://github.com/ShiyuFan0820/ai-work-system/blob/main/HANDOVER.md)) that your AI follows: a shared handbook every session agent reads first, plus each session agent's own rules learnt from your corrections.
 
@@ -156,6 +158,8 @@ Everything runs on your own Mac.
 [English](#en) | <strong>中文</strong>
 
 给 Claude Code 会话用的群聊。所有会话都回到同一个地方汇报：哪个任务做完了、哪个还在做、哪个在等你，一眼就知道。
+
+它是 [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system#zh) 的一部分，另一部分是 [AI 工作台](https://github.com/ShiyuFan0820/ai-workbench#zh)。
 
 > <strong>状态：</strong> 程序代码正在整理，准备开源。这个仓库现在有完整的说明和截图，代码之后放进来。
 
@@ -279,11 +283,11 @@ Everything runs on your own Mac.
 
 ## 整体体系的一部分
 
-SessionHub 是干活的地方，可以单独用，也是我的「My AI Work System」的一部分：
-- <strong>AI 工作台</strong>负责记录：session agent 的成果记到那里，它的定时提醒和复盘发到这个群里。
-- 一份<strong>知识库管理方法</strong>（总仓库里的 `HANDOVER.md`），你的 AI 照着做：建一本每个 session agent 开工前先读的共用手册，每个 session agent 还有从你的纠正里学到的自己的规则。
+SessionHub 是干活的地方，可以单独用，也是 [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system#zh) 的一部分：
+- <strong>[AI 工作台](https://github.com/ShiyuFan0820/ai-workbench#zh)</strong>负责记录：session agent 的成果记到那里，它的定时提醒和复盘发到这个群里。
+- 一份<strong>知识库管理方法</strong>（[`HANDOVER.md`](https://github.com/ShiyuFan0820/ai-work-system/blob/main/HANDOVER.md)），你的 AI 照着做：建一本每个 session agent 开工前先读的共用手册，每个 session agent 还有从你的纠正里学到的自己的规则。
 
-完整的架构和怎么统一管理，见「My AI Work System」总仓库。
+完整的架构和怎么统一管理，见总仓库 [My AI Work System](https://github.com/ShiyuFan0820/ai-work-system#zh)。
 
 ## 隐私
 
