@@ -1,4 +1,4 @@
-# SessionHub (working name)
+# SessionHub
 
 A group chat for your Claude Code sessions. Every session reports back to one place, so you always know which task is done, which is still working, and which is waiting for you.
 
@@ -32,6 +32,7 @@ Annotated tour: ![Main window, annotated](docs/img/01-overview.png)
 
 1. **Sessions finish quietly.** In Claude Code every task lives in its own session, and I usually run several at once. When one finishes, or stops halfway because it needs me (approve a permission, pick an option, log in, click "next"), there is no clear signal. I open each session to check, and some wait for hours before I notice.
 2. **Repeated work starts from zero.** Many tasks are similar: build a report, check a script, make a slide deck. I wanted one fixed session agent per type of work that carries on with the next similar task, with numbered tasks to keep them apart, so each session agent builds up its own SOP and way of working.
+3. **Scheduled task results are hard to find.** After a scheduled task runs, its result does not appear in the session list. To read it I have to open the scheduled task, then pick the run for that day. Daily and weekly jobs pile up and I simply stop reading them.
 
 ## Why a group chat
 
@@ -50,7 +51,7 @@ Each feature below has an annotated screenshot.
 7. **Hand work over.** When tasks overlap, forward a result to another session agent, e.g. Builder's script to Reviewer. ![Forward](docs/img/08-forward.png)
 8. **Images and files.** Paste a screenshot or attach a file; it goes to the right session. ![Files](docs/img/09-files.png)
 9. **Approve from the window.** When a session asks for a permission, an approval bar appears at the bottom. ![Approve](docs/img/10-approve.png)
-10. **Scheduled jobs post here too.** Daily or weekly jobs send their results to the same group. ![Scheduled](docs/img/10b-scheduled.png)
+10. **Scheduled task results come to the group.** Every run of a daily, weekly or monthly scheduled task posts its result into the same group, next to your other work. No more opening the scheduled task and picking the day of the run. ![Scheduled](docs/img/10b-scheduled.png)
 11. **Create a new session agent by chatting.** Tell the Coordinator or G "create a session agent that writes weekly sales reports". It asks you a few questions one at a time (name, what it does, what it hands back), writes the role for you, and the new session agent joins the group by itself. ![New session agent](docs/img/11-new-agent.png)
 
 ## How it works
@@ -107,7 +108,7 @@ Everything runs on your own Mac.
 
 ---
 
-# SessionHub（暂定名）
+# SessionHub
 
 给 Claude Code 会话用的群聊。所有会话都回到同一个地方汇报：哪个任务做完了、哪个还在做、哪个在等你，一眼就知道。
 
@@ -126,6 +127,10 @@ Everything runs on your own Mac.
 
 下文统一叫 session agent，避免和平常说的「智能体」混淆。
 
+![主界面](docs/img/00-hero.png)
+
+带标注的导览：![主界面（带标注）](docs/img/01-overview.png)
+
 ## 开始之前
 
 - **需要 Claude 订阅（Pro 或 Max，带 Claude Code）**，以及 macOS 上的 Claude 桌面程序。SessionHub 本身不带任何 AI 模型。
@@ -137,37 +142,42 @@ Everything runs on your own Mac.
 
 1. **会话做完了没人知道。** Claude Code 里每个任务是一个单独的会话，我常常几个同时跑。做完了、或者中途要我介入（批准权限、选方案、登录、点下一步），都没有明显提醒，只能一个个点进去看，有的等了几个小时才发现。
 2. **重复的工作每次从零开始。** 很多工作是同一类：做报表、检查脚本、做演示页。我想每类工作配一个固定的 session agent，下次同类任务接着做，用编号区分不同任务，慢慢沉淀出它自己的 SOP 和工作方法。
+3. **定时任务的结果很难看。** 定时任务跑完，结果不会出现在会话列表里，要先点进定时任务，再选中哪天的那次运行才能看到。每天、每周的任务一多，干脆就不看了。
 
 ## 为什么做成群聊
 
 群聊最直观：谁在干活、谁做完了、谁在等你，一眼就看到。所以我让每个 Claude Code 会话都到同一个群里汇报，派活、回复也都在群里。
 
-## 功能（每条配带标注的截图）
+## 功能
 
-1. **一句话派活**：输入 `@Builder 做一个发票解析脚本`，开出带编号的新会话（`#22`）。
-2. **进度一眼看清**：你的消息下面有勾：一个灰勾已发出，两个勾已收到，黄色在做，绿色做完，红色在等你。
-3. **「等你回复」突出显示**：要你处理的任务标红，顶部有计数，点一下跳过去。
-4. **弹窗提醒**：任务做完或要你处理时，Mac 横幅提醒（可选手机推送）。
-5. **session agent 主页**：点头像看它的任务列表，按最近活跃排序，每个任务的最新成果直接能看。
-6. **每个任务的专属聊天框**：点进一个任务，只和这个会话继续聊。
-7. **转交工作**：任务有交叉时，把结果转给另一个 session agent，比如把 Builder 写的脚本转给 Reviewer 检查。
-8. **图片和文件**：粘贴截图或加文件，送到对应的会话。
-9. **在窗口里批准**：会话要权限时，窗口底部出现批准横条。
-10. **定时任务也进群**：每天、每周的定时任务结果发到同一个群。
-11. **聊天就能建新的 session agent**：对群管家或 G 说「帮我建一个每周写销售报告的 session agent」，它会一个一个问你（叫什么、做什么、交付什么），帮你写好角色说明，新的 session agent 自己进群。
+每条功能都配了带标注的截图。
+
+1. **一句话派活**：输入 `@Builder 做一个发票解析脚本`，开出带编号的新会话（`#22`）。 ![功能 1](docs/img/02-assign.png)
+2. **进度一眼看清**：你的消息下面有勾：一个灰勾已发出，两个勾已收到，黄色在做，绿色做完，红色在等你。 ![功能 2](docs/img/03-ticks.png)
+3. **「等你回复」突出显示**：要你处理的任务标红，顶部有计数，点一下跳过去。 ![功能 3](docs/img/04-waiting.png)
+4. **弹窗提醒**：任务做完或要你处理时，Mac 横幅提醒（可选手机推送）。 ![功能 4](docs/img/05-notify.png)
+5. **session agent 主页**：点头像看它的任务列表，按最近活跃排序，每个任务的最新成果直接能看。 ![功能 5](docs/img/06-agent.png)
+6. **每个任务的专属聊天框**：点进一个任务，只和这个会话继续聊。 ![功能 6](docs/img/07-task-chat.png)
+7. **转交工作**：任务有交叉时，把结果转给另一个 session agent，比如把 Builder 写的脚本转给 Reviewer 检查。 ![功能 7](docs/img/08-forward.png)
+8. **图片和文件**：粘贴截图或加文件，送到对应的会话。 ![功能 8](docs/img/09-files.png)
+9. **在窗口里批准**：会话要权限时，窗口底部出现批准横条。 ![功能 9](docs/img/10-approve.png)
+10. **定时任务结果直接进群**：每天、每周、每月的定时任务，每跑一次结果就发到同一个群，和其他工作放在一起。不用再点进定时任务、选中哪天的运行去找。 ![功能 10](docs/img/10b-scheduled.png)
+11. **聊天就能建新的 session agent**：对群管家或 G 说「帮我建一个每周写销售报告的 session agent」，它会一个一个问你（叫什么、做什么、交付什么），帮你写好角色说明，新的 session agent 自己进群。 ![功能 11](docs/img/11-new-agent.png)
 
 ## 工作流程
+
+![工作流程](docs/img/architecture.png)
 
 1. 你在群里发一句话。
 2. 群管家（一个 Claude 会话）读到后，给你点名的 session agent 开一个带编号的任务会话，或者把你的回复转给已有的会话。
 3. 每个任务会话自己干活，每轮结束发一条简短的汇报到群里，带状态：进行中、已完成、等你回复、出错。
 4. 桌面程序显示汇报，更新勾、「等你回复」计数，并提醒你。
 
-## 使用方法（每步配截图）
+## 使用方法
 
-1. 安装并打开 SessionHub，群里已经有群管家和 G。
-2. 派第一个任务：输入 `@G 帮我总结这个 PDF`，附上文件。
-3. 等汇报。要你处理的任务会变红；用 `#编号 你的话` 回复，或者点进这个任务直接和它聊。
+1. 安装并打开 SessionHub，群里已经有群管家和 G。 ![第 1 步](docs/img/how-1.png)
+2. 派第一个任务：输入 `@G 帮我总结这个 PDF`，附上文件。 ![第 2 步](docs/img/how-2.png)
+3. 等汇报。要你处理的任务会变红；用 `#编号 你的话` 回复，或者点进这个任务直接和它聊。 ![第 3 步](docs/img/how-3.png)
 4. 发现同一类活总在派时，让群管家给它建一个 session agent（功能 11）。之后这类活直接 `@新的 session agent`。
 
 ## 在手机上用
@@ -175,9 +185,11 @@ Everything runs on your own Mac.
 活还是在 Mac 上干，手机只是看群和发话的窗口。
 
 1. Mac 和手机都装 [Tailscale](https://tailscale.com)，登录同一个账号。
-2. 在 Mac 上的 SessionHub 里点 **菜单 > 用手机打开**，出现二维码。
-3. 用手机扫码，把手机上显示的 6 位码输进 Mac，配对完成。
+2. 在 Mac 上的 SessionHub 里点 **菜单 > 用手机打开**，出现二维码。 ![二维码](docs/img/phone-1.png)
+3. 用手机扫码，把手机上显示的 6 位码输进 Mac，配对完成。 ![配对](docs/img/phone-2.png)
 4. 可选：把页面加到主屏幕，像 App 一样打开。
+
+![手机](docs/img/phone-3.png)
 
 手机上能看群、派活、回复、发图片和文件、搜索；打开某个任务的 Claude 会话还是要在 Mac 上。Mac 必须开着并联网。
 
