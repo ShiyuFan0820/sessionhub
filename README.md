@@ -1,5 +1,7 @@
 # SessionHub
 
+<a name="en"></a>**English** | [中文](#zh)
+
 A group chat for your Claude Code sessions. Every session reports back to one place, so you always know which task is done, which is still working, and which is waiting for you.
 
 > **Status:** the app code is being prepared for release. This repo has the full documentation and screenshots now; the code will be added here.
@@ -158,7 +160,11 @@ Everything runs on your own Mac.
 
 ---
 
+<a name="zh"></a>
+
 # SessionHub
+
+[English](#en) | **中文**
 
 给 Claude Code 会话用的群聊。所有会话都回到同一个地方汇报：哪个任务做完了、哪个还在做、哪个在等你，一眼就知道。
 
